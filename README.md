@@ -128,12 +128,10 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [GeoLibre](https://github.com/opengeos/GeoLibre) - Lightweight, cloud-native GIS platform to visualize, explore and analyze geospatial data.
 
 ## Utilities
-
-- [Open Source Store](https://github.com/marlonferreira1800-hue/open-source-store) - Cross-platform open-source app store built directly on top of GitHub Releases with SHA-256 verification and one-click updates.
-
 - [BongoCat](https://github.com/ayangweb/BongoCat) - Desktop pet cat that reacts to your keyboard and mouse.
 - [EcoPaste](https://github.com/EcoPasteHub/EcoPaste) - Cross-platform clipboard manager.
 - [NeoHtop](https://github.com/Abdenasser/neohtop) - Modern, cross-platform system monitor in the spirit of htop.
+- [Open Source Store](https://github.com/marlonferreira1800-hue/open-source-store) - Cross-platform open-source app store built directly on top of GitHub Releases with SHA-256 verification and one-click updates.
 - [Pake](https://github.com/tw93/Pake) - Turn any web page into a lightweight desktop app with one command.
 - [Seelen UI](https://github.com/eythaann/Seelen-UI) - Fully customizable desktop environment for Windows 10/11 with dock, toolbar and launcher.
 - [Swift Salamander](https://swiftsalamander.app) - Multi-pane file manager for macOS with cloud and network storage, batch rename, disk analyzer and integrated terminal. Closed-source. (Commercial)
