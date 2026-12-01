@@ -129,6 +129,8 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Utilities
 
+- [Open Source Store](https://github.com/marlonferreira1800-hue/open-source-store) - Cross-platform open-source app store built directly on top of GitHub Releases with SHA-256 verification and one-click updates.
+
 - [BongoCat](https://github.com/ayangweb/BongoCat) - Desktop pet cat that reacts to your keyboard and mouse.
 - [EcoPaste](https://github.com/EcoPasteHub/EcoPaste) - Cross-platform clipboard manager.
 - [NeoHtop](https://github.com/Abdenasser/neohtop) - Modern, cross-platform system monitor in the spirit of htop.
