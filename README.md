@@ -100,6 +100,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - Continuation of Clash Verge, a proxy client built on the Mihomo core.
 - [Nym Wallet](https://github.com/nymtech/nym) - Desktop wallet for the Nym mixnet.
 - [Padloc](https://github.com/padloc/padloc) - Open-source password manager for individuals and teams.
+- [R-SCOPE](https://github.com/RED-Technology-Labs/RSCOPE) - Open-source desktop workspace for investigating a public hostname: DNS, RDAP, hosting, HTTP and TLS observations with a globe, topology and timeline, saved locally. Early alpha, Windows only. (Free & Open Source)
 
 ## Media & Recording
 
