@@ -105,6 +105,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 - [Cap](https://github.com/CapSoftware/Cap) - Open-source screen recorder and sharing tool. (Commercial)
 - [Lap](https://github.com/julyx10/lap) - Lap is a free, open-source, local-first photo manager for macOS, Windows, and Linux. 
+- [LocalSR](https://github.com/HerRei/local-upscale) - Offline AI upscaler for photos and videos that also removes noise, blur and JPEG artifacts and adds colour.
 - [Multistream](https://github.com/ilanzgx/multistream) - Watch multiple live streams simultaneously from Twitch, Kick, and YouTube with integrated chat, stream recording, and local AI transcription.
 - [Musicat](https://github.com/basharovV/musicat) - Sleek desktop music player and tagger for offline music.
 - [Spacedrive](https://github.com/spacedriveapp/spacedrive) - Cross-device virtual file explorer.
