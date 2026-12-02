@@ -96,6 +96,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Networking & Security
 
+- [404ME](https://github.com/DamienDrash/404me) - Drafts GDPR deletion requests to data brokers and people-search sites, tracks deadlines and keeps the data encrypted on the device; open source, in alpha.
 - [Clash Nyanpasu](https://github.com/libnyanpasu/clash-nyanpasu) - Another Clash GUI based on Tauri.
 - [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - Continuation of Clash Verge, a proxy client built on the Mihomo core.
 - [Nym Wallet](https://github.com/nymtech/nym) - Desktop wallet for the Nym mixnet.
