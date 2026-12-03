@@ -51,6 +51,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [OpenAI Translator](https://github.com/openai-translator/openai-translator) - Browser extension and desktop app for AI-powered translation and summarization.
 - [Pot](https://github.com/pot-app/pot-desktop) - Translation and OCR tool with support for AI translation services.
 - [Screenpipe](https://github.com/mediar-ai/screenpipe) - Records your screen and audio locally to give AI context about your work. (Commercial)
+- [Sena Prompt Pet](https://github.com/tomato-hug/sena-prompt-pet) - Musical desktop pet that rewrites AI prompts in place with one hotkey in any app (Claude Code, Cursor, ChatGPT), with expert and custom styles, fidelity checks and zero keystroke logging.
 
 ## Notes & Knowledge
 
