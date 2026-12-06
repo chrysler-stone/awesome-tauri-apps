@@ -98,6 +98,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 - [Clash Nyanpasu](https://github.com/libnyanpasu/clash-nyanpasu) - Another Clash GUI based on Tauri.
 - [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - Continuation of Clash Verge, a proxy client built on the Mihomo core.
+- [Donut Browser](https://github.com/donutbrowser/donutbrowser) - Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry. (Commercial)
 - [Nym Wallet](https://github.com/nymtech/nym) - Desktop wallet for the Nym mixnet.
 - [Padloc](https://github.com/padloc/padloc) - Open-source password manager for individuals and teams.
 
