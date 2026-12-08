@@ -124,6 +124,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 - [BeanDesk](https://github.com/SuperDaniel-cn/BeanDesk) - A modern, lightweight cross-platform desktop financial workbench for Beancount & Fava with GAAP statements.
 - [Wealthfolio](https://github.com/wealthfolio/wealthfolio) - Private, local-first investment tracker.
+- [Zenith Finance](https://github.com/mukesh-craft/zenith) - Local-first AI finance research agent: live quotes, news, portfolio, backtester and 31 tools in a native Tauri app; BYOK or local models, encrypted on-device, no telemetry.
 
 ## Science & Data
 
