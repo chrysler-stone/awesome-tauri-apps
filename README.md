@@ -44,6 +44,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [CodexMonitor](https://github.com/Dimillian/CodexMonitor) - Desktop app to monitor and manage Codex sessions, for macOS and Linux.
 - [Helicon](https://github.com/HarjjotSinghh/helicon) - Desktop GUI for Meta's Muse Code CLI with threads across projects, inline diffs and one-at-a-time approvals. Unofficial, not affiliated with Meta.
 - [Opcode](https://github.com/winfunc/opcode) - GUI for Claude Code to manage sessions, agents and projects (formerly Claudia).
+- [ResetDial](https://github.com/Achilles822/resetdial) - Native Liquid Glass menu-bar and system-tray dial for tracking Antigravity, Cursor, OpenAI Codex, and Claude Code quotas and official global resets, for macOS and Windows.
 
 ### Assistants & Context
 
