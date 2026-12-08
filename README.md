@@ -76,6 +76,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Productivity
 
+- [Alpha File Manager](https://github.com/kizemo/alpha-file-manager) - File manager with a permanent folder tree, recursive folder comparison and sync, SFTP/FTP/FTPS and a built-in MCP server for AI assistants.
 - [Asyar](https://github.com/Xoshbin/asyar) - The power of Raycast. The speed of Alfred. Privacy by design.
 - [fly-island](https://github.com/flyl1u/fly-island) - Open-source Windows Dynamic Island for message alerts, coding agent approvals, clipboard history, music, and daily tasks.
 - [Focus](https://ripplestudios.app) - Local-first Windows desktop application for automated personal time tracking. Closed-source.
