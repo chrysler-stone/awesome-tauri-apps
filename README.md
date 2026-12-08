@@ -66,6 +66,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 ## Developer Tools
 
 - [DevPod](https://github.com/loft-sh/devpod) - Client-only tool to create reproducible dev environments on any backend.
+- [EasyAlias](https://github.com/hannesgnann-hub/easyalias) - Open-source manager for shell aliases and multi-step terminal automations with schedules and global hotkeys.
 - [GitButler](https://github.com/gitbutlerapp/gitbutler) - Git client with virtual branches and a modern workflow.
 - [Hopp](https://github.com/gethopp/hopp) - Open-source remote pair programming app.
 - [Hoppscotch](https://github.com/hoppscotch/hoppscotch) - Open-source API development ecosystem (desktop app built with Tauri). (Commercial)
