@@ -88,6 +88,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Unrich](https://coneno.com/en/apps/unrich/) - Plain-text scratchpad for macOS that cleans pasted text, shows what changed, and organizes snippets on boards with columns. Closed-source. (Paid)
 - [Zmina](https://zmina.app) - Clipboard manager that suggests actions based on the app you're pasting into, for macOS. Closed-source. (Commercial)
 - [Lanjut](https://lanjut.org) - Free, open-source ATS résumé and CV builder. Local-first, runs in your browser or as a desktop app. No account, nothing uploaded. (Free & Open Source)
+- [NexusPM](https://github.com/miplo/NexusPM) - Open-source (AGPL-3.0) Windows desktop project manager with an AES-256-GCM encrypted local vault and direct self-hosted PostgreSQL support.
 
 ## Communication
 
