@@ -44,6 +44,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [CodexMonitor](https://github.com/Dimillian/CodexMonitor) - Desktop app to monitor and manage Codex sessions, for macOS and Linux.
 - [Helicon](https://github.com/HarjjotSinghh/helicon) - Desktop GUI for Meta's Muse Code CLI with threads across projects, inline diffs and one-at-a-time approvals. Unofficial, not affiliated with Meta.
 - [Opcode](https://github.com/winfunc/opcode) - GUI for Claude Code to manage sessions, agents and projects (formerly Claudia).
+- [SkillScout](https://github.com/yidasanqian/skillscout) - Cross-platform desktop GUI for the open agent skills tool (npx skills), covering search, install, preview, update and removal for Claude Code, Codex and Cursor.
 
 ### Assistants & Context
 
