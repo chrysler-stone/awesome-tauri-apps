@@ -102,6 +102,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Donut Browser](https://github.com/donutbrowser/donutbrowser) - Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry. (Commercial)
 - [Nym Wallet](https://github.com/nymtech/nym) - Desktop wallet for the Nym mixnet.
 - [Padloc](https://github.com/padloc/padloc) - Open-source password manager for individuals and teams.
+- [Whilo Trace](https://github.com/Whilo-Labs/whilo-trace) - Network path monitor with per-hop packet loss and latency for several hosts at once, a timeline, a route map and a report for the ISP.
 
 ## Media & Recording
 
