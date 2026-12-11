@@ -72,6 +72,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [kftray](https://github.com/hcavarsan/kftray) - Manage Kubernetes port-forwards from the system tray.
 - [SGSql](https://github.com/stalingino/sgsql) - Fast SQL client for MySQL, PostgreSQL, SQLite and Oracle, with MCP sharing for AI agents.
 - [Tabularis](https://github.com/TabularisDB/tabularis) - Open-source desktop SQL workspace with 3 built-in database drivers and 29 shipped driver plugins.
+- [TokenSieve](https://github.com/DtronicE/TokenSieve) - Local-first desktop app and CLI for optimizing AI prompts and documents, with inspectable diffs and token-usage reports.
 - [Yaak](https://github.com/mountain-loop/yaak) - Fast, offline-friendly API client for REST, GraphQL, gRPC and more. (Commercial)
 
 ## Productivity
