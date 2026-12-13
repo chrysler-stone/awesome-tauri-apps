@@ -140,6 +140,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - Multi-connection download manager for Windows, macOS and Linux with crash-safe resume, a browser extension, video and torrent downloads.
 - [Seelen UI](https://github.com/eythaann/Seelen-UI) - Fully customizable desktop environment for Windows 10/11 with dock, toolbar and launcher.
 - [Swift Salamander](https://swiftsalamander.app) - Multi-pane file manager for macOS with cloud and network storage, batch rename, disk analyzer and integrated terminal. Closed-source. (Commercial)
+- [Zylra](https://github.com/Aetherdz/zylra) - Local-first download studio with a Rust segmented engine, native yt-dlp media downloads and one persistent resumable queue.
 
 ## Contributing
 
