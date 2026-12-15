@@ -97,6 +97,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Networking & Security
 
+- [BTC Migration Kit](https://github.com/btcmigrationkit/btc-migration-kit) - Finds the Bitcoin outputs whose public key is already on the chain (BIP 362) and prepares unsigned PSBTs to move them with the signer you already use; open source, MIT or Apache-2.0.
 - [Clash Nyanpasu](https://github.com/libnyanpasu/clash-nyanpasu) - Another Clash GUI based on Tauri.
 - [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - Continuation of Clash Verge, a proxy client built on the Mihomo core.
 - [Donut Browser](https://github.com/donutbrowser/donutbrowser) - Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry. (Commercial)
