@@ -97,6 +97,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Networking & Security
 
+- [Aether Next](https://github.com/deathline94/aether-next) - Free open-source anti-censorship client for Windows (Tauri v2) and Android, no server, config or account needed; MASQUE, WireGuard, Gool, Tor and Psiphon with anti-DPI obfuscation.
 - [Clash Nyanpasu](https://github.com/libnyanpasu/clash-nyanpasu) - Another Clash GUI based on Tauri.
 - [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev) - Continuation of Clash Verge, a proxy client built on the Mihomo core.
 - [Donut Browser](https://github.com/donutbrowser/donutbrowser) - Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry. (Commercial)
