@@ -34,6 +34,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 - [Handy](https://github.com/cjpais/Handy) - Free, open-source, offline speech-to-text for any text field.
 - [talat](https://talat.app) - Transcribes meetings and dictation on your own machine, with notes and summaries, for macOS and Windows. Closed-source. (Commercial)
+- [Transcribber](https://github.com/maystudios/Transcribber) - Windows tray dictation that types into the focused window, with speech recognition through a signed-in Claude Code or Codex CLI. Free and unofficial; needs a Claude subscription or a ChatGPT plan.
 - [Vibe](https://github.com/thewh1teagle/vibe) - Local audio/video transcription powered by Whisper.
 - [Whispering](https://github.com/epicenter-so/epicenter) - Open-source push-to-talk dictation app with local and cloud transcription.
 
