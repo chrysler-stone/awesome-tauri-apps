@@ -136,6 +136,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 - [BongoCat](https://github.com/ayangweb/BongoCat) - Desktop pet cat that reacts to your keyboard and mouse.
 - [EcoPaste](https://github.com/EcoPasteHub/EcoPaste) - Cross-platform clipboard manager.
+- [FluentCopy](https://github.com/cao123-2024/FluentCopy) - File transfer tool for Windows 10/11 with drag-and-drop from File Explorer, progress window, stop-and-rollback, and FastCopy acceleration.
 - [NeoHtop](https://github.com/Abdenasser/neohtop) - Modern, cross-platform system monitor in the spirit of htop.
 - [Pake](https://github.com/tw93/Pake) - Turn any web page into a lightweight desktop app with one command.
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - Multi-connection download manager for Windows, macOS and Linux with crash-safe resume, a browser extension, video and torrent downloads.
