@@ -117,6 +117,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Games & Launchers
 
+- [8th Rank](https://github.com/Abhiraj-Tulsyan/eighth-rank) - Chess trainer for students and teachers with lessons, offline puzzles, games and analysis against Stockfish, and live classes on a shared board.
 - [Modrinth App](https://github.com/modrinth/code) - Launcher for Minecraft mods and modpacks.
 - [Overlayed](https://github.com/overlayeddev/overlayed) - Voice chat overlay for Discord.
 - [Parlour](https://github.com/braedonsaunders/parlour) - Card games like Hearts, Euchre, Cribbage and solitaire, played against bots or with friends over a peer-to-peer room code with no accounts.
