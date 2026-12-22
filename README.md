@@ -32,6 +32,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ### Speech & Transcription
 
+- [FireVoice](https://github.com/fabwaseem/firevoice) - Local text to speech, voice cloning, dictation and dubbing.
 - [Handy](https://github.com/cjpais/Handy) - Free, open-source, offline speech-to-text for any text field.
 - [talat](https://talat.app) - Transcribes meetings and dictation on your own machine, with notes and summaries, for macOS and Windows. Closed-source. (Commercial)
 - [Vibe](https://github.com/thewh1teagle/vibe) - Local audio/video transcription powered by Whisper.
