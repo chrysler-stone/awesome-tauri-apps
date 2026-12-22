@@ -49,6 +49,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 ### Assistants & Context
 
 - [Beav](https://github.com/Jamailar/Beav) - Local-first social-media workspace with per-account spaces, reusable image templates and an AI-accessible asset library; source available for non-commercial use. (Commercial)
+- [Nuttle](https://github.com/shiyue1250/nuttle) - Local-first library of the posts with full reply trees, group chats, video transcripts and email you read, served to Claude Code, Codex and other AI clients over a local MCP server, with outputs cited to the original quote; open source (AGPL-3.0). (Commercial)
 - [OpenAI Translator](https://github.com/openai-translator/openai-translator) - Browser extension and desktop app for AI-powered translation and summarization.
 - [Pot](https://github.com/pot-app/pot-desktop) - Translation and OCR tool with support for AI translation services.
 - [Screenpipe](https://github.com/mediar-ai/screenpipe) - Records your screen and audio locally to give AI context about your work. (Commercial)
