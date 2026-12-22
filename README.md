@@ -43,6 +43,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [CC Switch](https://github.com/farion1231/cc-switch) - Desktop tool to manage and switch providers and configs for Claude Code, Codex and similar AI coding CLIs.
 - [CodexMonitor](https://github.com/Dimillian/CodexMonitor) - Desktop app to monitor and manage Codex sessions, for macOS and Linux.
 - [Helicon](https://github.com/HarjjotSinghh/helicon) - Desktop GUI for Meta's Muse Code CLI with threads across projects, inline diffs and one-at-a-time approvals. Unofficial, not affiliated with Meta.
+- [Lyrito](https://github.com/SerialNumber9/Lyrito) - Desktop app for discovering and managing skills, plugins and MCP servers for Claude Code, Codex and other coding agents.
 - [Opcode](https://github.com/winfunc/opcode) - GUI for Claude Code to manage sessions, agents and projects (formerly Claudia).
 - [Verre](https://github.com/EveningStudy/verre) - Lightweight (~14 MB) native desktop and headless web workspace for running Claude Code, Codex and 20 ACP coding agents in one window without prompt or MCP injection.
 
