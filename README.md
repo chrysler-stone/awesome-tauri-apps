@@ -44,7 +44,8 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [CodexMonitor](https://github.com/Dimillian/CodexMonitor) - Desktop app to monitor and manage Codex sessions, for macOS and Linux.
 - [Helicon](https://github.com/HarjjotSinghh/helicon) - Desktop GUI for Meta's Muse Code CLI with threads across projects, inline diffs and one-at-a-time approvals. Unofficial, not affiliated with Meta.
 - [Opcode](https://github.com/winfunc/opcode) - GUI for Claude Code to manage sessions, agents and projects (formerly Claudia).
-- [Piⁿ](https://github.com/zhexusun10/Pi-n) - Desktop workspace for the Pi coding agent with inline diffs, a terminal and a task graph for running agents in parallel.
+- [pi-n](https://github.com/zhexusun10/pi-n) - Desktop workspace for the Pi coding agent with inline diffs, a terminal and a task graph for running agents in parallel.
+- [Verre](https://github.com/EveningStudy/verre) - Lightweight (~14 MB) native desktop and headless web workspace for running Claude Code, Codex and 20 ACP coding agents in one window without prompt or MCP injection.
 
 ### Assistants & Context
 
@@ -87,6 +88,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Supply Chain Toolkit](https://github.com/SuperDaniel-cn/supply_chain_toolkit) - A zero-database, offline desktop inventory decision-making and forecasting tool for procurement and supply chain planners.
 - [Team Times Viewer](https://kmuncie.com/team-times) - Shows which teammates are working right now, based on their schedules and time zones. Syncs across Mac, iPhone and iPad with iCloud. Closed-source. (Paid)
 - [Unrich](https://coneno.com/en/apps/unrich/) - Plain-text scratchpad for macOS that cleans pasted text, shows what changed, and organizes snippets on boards with columns. Closed-source. (Paid)
+- [Verve](https://github.com/ParthJadhav/Verve) - Keyboard launcher for macOS with file search and a built-in calculator.
 - [Zmina](https://zmina.app) - Clipboard manager that suggests actions based on the app you're pasting into, for macOS. Closed-source. (Commercial)
 - [Lanjut](https://lanjut.org) - Free, open-source ATS résumé and CV builder. Local-first, runs in your browser or as a desktop app. No account, nothing uploaded. (Free & Open Source)
 
@@ -117,6 +119,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Games & Launchers
 
+- [Gamekin](https://www.gamekin.app/en) - Closed-source Windows gaming overlay for voice questions and pinned interactive guides. (Commercial)
 - [Modrinth App](https://github.com/modrinth/code) - Launcher for Minecraft mods and modpacks.
 - [Overlayed](https://github.com/overlayeddev/overlayed) - Voice chat overlay for Discord.
 - [Parlour](https://github.com/braedonsaunders/parlour) - Card games like Hearts, Euchre, Cribbage and solitaire, played against bots or with friends over a peer-to-peer room code with no accounts.
