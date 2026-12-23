@@ -78,6 +78,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 ## Productivity
 
 - [Asyar](https://github.com/Xoshbin/asyar) - The power of Raycast. The speed of Alfred. Privacy by design.
+- [ERPlora](https://erplora.com/app/) - Point-of-sale companion app for the ERPlora cloud ERP that prints to ESC/POS receipt printers and opens cash drawers, for Windows, Linux and Android. Source-available. (Commercial)
 - [fly-island](https://github.com/flyl1u/fly-island) - Open-source Windows Dynamic Island for message alerts, coding agent approvals, clipboard history, music, and daily tasks.
 - [Focus](https://ripplestudios.app) - Local-first Windows desktop application for automated personal time tracking. Closed-source.
 - [Kunkun](https://github.com/kunkunsh/kunkun) - Extensible cross-platform launcher with a plugin system.
