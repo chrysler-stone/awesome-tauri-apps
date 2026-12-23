@@ -104,6 +104,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Donut Browser](https://github.com/donutbrowser/donutbrowser) - Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry. (Commercial)
 - [Nym Wallet](https://github.com/nymtech/nym) - Desktop wallet for the Nym mixnet.
 - [Padloc](https://github.com/padloc/padloc) - Open-source password manager for individuals and teams.
+- [Veloce Desktop](https://github.com/frank-vpl/Veloce-Desktop) - Free, open-source VPN client for Windows, Linux and macOS, powered by the sing-box (Hiddify) and Aether (Cloudflare WARP) cores.
 
 ## Media & Recording
 
