@@ -122,6 +122,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Modrinth App](https://github.com/modrinth/code) - Launcher for Minecraft mods and modpacks.
 - [Overlayed](https://github.com/overlayeddev/overlayed) - Voice chat overlay for Discord.
 - [Parlour](https://github.com/braedonsaunders/parlour) - Card games like Hearts, Euchre, Cribbage and solitaire, played against bots or with friends over a peer-to-peer room code with no accounts.
+- [xd launcher](https://github.com/sqmok/xdlauncher) - Minecraft launcher for Windows and Linux with isolated instances, Modrinth and CurseForge mod catalogs, one-click Fabric, Forge, NeoForge and OptiFine installs and automatic Java. Russian-language interface.
 
 ## Finance
 
