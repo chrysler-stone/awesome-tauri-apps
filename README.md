@@ -96,6 +96,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Aster Mail](https://github.com/Aster-Privacy/Aster-Mail) - Private, end-to-end encrypted email with post-quantum protection, PGP, aliases, and custom domains. (Commercial)
 - [Cinny Desktop](https://github.com/cinnyapp/cinny-desktop) - Desktop client for the Cinny Matrix client.
 - [Dorion](https://github.com/SpikeHD/Dorion) - Lightweight alternative Discord client with plugin and theme support.
+- [Post Them all](https://postthemall.app/) - Publish to X, Facebook, Instagram and LinkedIn from one desktop app with separate accounts and post history for each brand.
 
 ## Networking & Security
 
