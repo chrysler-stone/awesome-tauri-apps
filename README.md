@@ -59,6 +59,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [inkling](https://github.com/Squidys-Tools/inkling) - Local-first library for saving articles, images, PDFs, notes, quotes and videos, found again with semantic search and OCR.
 - [Knovum](https://github.com/madebyzan/knovum) - Local-first AI knowledge workspace putting notes, PDFs and recordings on one infinite canvas, with on-device transcription and answers cited to the exact page or timestamp.
 - [Lokus](https://github.com/lokus-ai/lokus) - Local-first note-taking app with a block editor and wiki-style linking.
+- [Markdific](https://markdific.com) - Closed-source Markdown viewer and editor for Mac, Windows and Linux with visual editing and PDF, Word and HTML export. (Commercial)
 - [MarkFlowy](https://github.com/drl990114/MarkFlowy) - Modern Markdown editor with a WYSIWYG mode.
 - [mdSilo](https://github.com/mdSilo/mdSilo-app) - Lightweight Markdown knowledge base with bidirectional links.
 - [NoteGen](https://github.com/codexu/note-gen) - Markdown notes with AI-assisted capture and sync.
