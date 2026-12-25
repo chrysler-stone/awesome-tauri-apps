@@ -136,6 +136,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Utilities
 
+- [BarqBeam](https://github.com/qendral/barqbeam-releases) - Free, open-source Windows download manager with a pure-Rust media engine (YouTube/HLS/DASH, no FFmpeg or yt-dlp), multi-segment HTTP acceleration, a browser extension, and a native Win32 progress window.
 - [BongoCat](https://github.com/ayangweb/BongoCat) - Desktop pet cat that reacts to your keyboard and mouse.
 - [EcoPaste](https://github.com/EcoPasteHub/EcoPaste) - Cross-platform clipboard manager.
 - [NeoHtop](https://github.com/Abdenasser/neohtop) - Modern, cross-platform system monitor in the spirit of htop.
