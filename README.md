@@ -136,6 +136,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Utilities
 
+- [BoltArc](https://github.com/engsiam/boltarc) - Fast, free archive manager for ZIP, TAR.ZST, 7z and RAR extraction, with one-click right-click compress, password ZIP, split archives and search inside archives.
 - [BongoCat](https://github.com/ayangweb/BongoCat) - Desktop pet cat that reacts to your keyboard and mouse.
 - [EcoPaste](https://github.com/EcoPasteHub/EcoPaste) - Cross-platform clipboard manager.
 - [NeoHtop](https://github.com/Abdenasser/neohtop) - Modern, cross-platform system monitor in the spirit of htop.
