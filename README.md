@@ -108,6 +108,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 ## Media & Recording
 
 - [AudioGhost](https://github.com/0x0funky/audioghost-ai) - Pull any sound out of audio or video by typing what it is (SAM-Audio), then mix and export, offline on your own GPU.
+- [BiliKino](https://github.com/LexianLix/BiliKino) - Third-party Bilibili desktop client for Windows with liquid-glass UI, anti-PCDN CDN selection and multi-screen live viewing.
 - [Cap](https://github.com/CapSoftware/Cap) - Open-source screen recorder and sharing tool. (Commercial)
 - [Lap](https://github.com/julyx10/lap) - Lap is a free, open-source, local-first photo manager for macOS, Windows, and Linux. 
 - [LocalSR](https://github.com/HerRei/local-upscale) - Offline AI upscaler for photos and videos that also removes noise, blur and JPEG artifacts and adds colour.
