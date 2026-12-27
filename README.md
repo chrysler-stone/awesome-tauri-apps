@@ -89,7 +89,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Unrich](https://coneno.com/en/apps/unrich/) - Plain-text scratchpad for macOS that cleans pasted text, shows what changed, and organizes snippets on boards with columns. Closed-source. (Paid)
 - [Verve](https://github.com/ParthJadhav/Verve) - Keyboard launcher for macOS with file search and a built-in calculator.
 - [Zmina](https://zmina.app) - Clipboard manager that suggests actions based on the app you're pasting into, for macOS. Closed-source. (Commercial)
-- [Lanjut](https://lanjut.org) - Free, open-source ATS résumé and CV builder. Local-first, runs in your browser or as a desktop app. No account, nothing uploaded. (Free & Open Source)
+- [Lanjut](https://lanjut.org) - Free, open-source ATS rÃ©sumÃ© and CV builder. Local-first, runs in your browser or as a desktop app. No account, nothing uploaded. (Free & Open Source)
 
 ## Communication
 
@@ -138,6 +138,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 - [BongoCat](https://github.com/ayangweb/BongoCat) - Desktop pet cat that reacts to your keyboard and mouse.
 - [EcoPaste](https://github.com/EcoPasteHub/EcoPaste) - Cross-platform clipboard manager.
+- [HybridCAM](https://github.com/BrutaliAtklats/hybridcam) - Offline-first 2.5D/3D CNC CAD/CAM & woodworking desktop app with parametric modeling, plywood nesting, V-carve inlays, Dexel simulation, and direct GRBL USB control; free for personal and hobbyist use. (Commercial)
 - [NeoHtop](https://github.com/Abdenasser/neohtop) - Modern, cross-platform system monitor in the spirit of htop.
 - [Pake](https://github.com/tw93/Pake) - Turn any web page into a lightweight desktop app with one command.
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - Multi-connection download manager for Windows, macOS and Linux with crash-safe resume, a browser extension, video and torrent downloads.
