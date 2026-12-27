@@ -45,6 +45,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Helicon](https://github.com/HarjjotSinghh/helicon) - Desktop GUI for Meta's Muse Code CLI with threads across projects, inline diffs and one-at-a-time approvals. Unofficial, not affiliated with Meta.
 - [Opcode](https://github.com/winfunc/opcode) - GUI for Claude Code to manage sessions, agents and projects (formerly Claudia).
 - [Verre](https://github.com/EveningStudy/verre) - Lightweight (~14 MB) native desktop and headless web workspace for running Claude Code, Codex and 20 ACP coding agents in one window without prompt or MCP injection.
+- [VOOL Goblin](https://github.com/Parad0x-Labs/vool) - Local-first AI coding workstation and personal assistant built with zero-dependency Node.js 22 and Tauri v2 for macOS, Windows and Linux, supporting local models and BYOK cloud providers.
 
 ### Assistants & Context
 
