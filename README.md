@@ -89,7 +89,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Unrich](https://coneno.com/en/apps/unrich/) - Plain-text scratchpad for macOS that cleans pasted text, shows what changed, and organizes snippets on boards with columns. Closed-source. (Paid)
 - [Verve](https://github.com/ParthJadhav/Verve) - Keyboard launcher for macOS with file search and a built-in calculator.
 - [Zmina](https://zmina.app) - Clipboard manager that suggests actions based on the app you're pasting into, for macOS. Closed-source. (Commercial)
-- [Lanjut](https://lanjut.org) - Free, open-source ATS rÃ©sumÃ© and CV builder. Local-first, runs in your browser or as a desktop app. No account, nothing uploaded. (Free & Open Source)
+- [Lanjut](https://lanjut.org) - Free, open-source ATS résumé and CV builder. Local-first, runs in your browser or as a desktop app. No account, nothing uploaded. (Free & Open Source)
 
 ## Communication
 
