@@ -68,6 +68,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 - [DevPod](https://github.com/loft-sh/devpod) - Client-only tool to create reproducible dev environments on any backend.
 - [GitButler](https://github.com/gitbutlerapp/gitbutler) - Git client with virtual branches and a modern workflow.
+- [Hatoba](https://github.com/scarletkc/Hatoba) - Open-source SSH client with an AI assistant beside each terminal, SFTP, port forwarding, and end-to-end encrypted sync through your own Cloudflare account or server.
 - [Hopp](https://github.com/gethopp/hopp) - Open-source remote pair programming app.
 - [Hoppscotch](https://github.com/hoppscotch/hoppscotch) - Open-source API development ecosystem (desktop app built with Tauri). (Commercial)
 - [kftray](https://github.com/hcavarsan/kftray) - Manage Kubernetes port-forwards from the system tray.
