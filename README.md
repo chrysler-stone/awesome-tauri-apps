@@ -138,6 +138,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 - [BongoCat](https://github.com/ayangweb/BongoCat) - Desktop pet cat that reacts to your keyboard and mouse.
 - [EcoPaste](https://github.com/EcoPasteHub/EcoPaste) - Cross-platform clipboard manager.
+- [ESP-WOL-Flasher](https://github.com/methanol-dev/esp-wol-kit) - Portable Tauri v2 Windows flasher with an embedded Rust ESP8266 SLIP bootloader programmer and 1-click Wake-on-LAN setup for waking PCs via Telegram behind CGNAT.
 - [NeoHtop](https://github.com/Abdenasser/neohtop) - Modern, cross-platform system monitor in the spirit of htop.
 - [Pake](https://github.com/tw93/Pake) - Turn any web page into a lightweight desktop app with one command.
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - Multi-connection download manager for Windows, macOS and Linux with crash-safe resume, a browser extension, video and torrent downloads.
