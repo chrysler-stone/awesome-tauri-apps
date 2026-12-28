@@ -126,6 +126,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 ## Finance
 
 - [BeanDesk](https://github.com/SuperDaniel-cn/BeanDesk) - A modern, lightweight cross-platform desktop financial workbench for Beancount & Fava with GAAP statements.
+- [Chartaurus](https://github.com/SenseiIssei/Chartaurus) - Trades your own exchange accounts, with live chart, order book, alerts, journal and practice money.
 - [Wealthfolio](https://github.com/wealthfolio/wealthfolio) - Private, local-first investment tracker.
 
 ## Science & Data
