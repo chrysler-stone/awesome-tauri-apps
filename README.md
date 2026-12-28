@@ -41,6 +41,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 - [Bloop](https://github.com/BloopAI/bloop) - AI-powered code search and Q&A over your codebase (archived).
 - [CC Switch](https://github.com/farion1231/cc-switch) - Desktop tool to manage and switch providers and configs for Claude Code, Codex and similar AI coding CLIs.
+- [Codex Usage Desktop](https://github.com/itvincent-git/codex-usage-desktop) - macOS menu bar / Windows tray app to monitor OpenAI Codex quota (5-hour/weekly limits and reset times), token usage and costs, and switch accounts. Local-first.
 - [CodexMonitor](https://github.com/Dimillian/CodexMonitor) - Desktop app to monitor and manage Codex sessions, for macOS and Linux.
 - [Helicon](https://github.com/HarjjotSinghh/helicon) - Desktop GUI for Meta's Muse Code CLI with threads across projects, inline diffs and one-at-a-time approvals. Unofficial, not affiliated with Meta.
 - [Opcode](https://github.com/winfunc/opcode) - GUI for Claude Code to manage sessions, agents and projects (formerly Claudia).
