@@ -66,6 +66,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Developer Tools
 
+- [DataOmni](https://github.com/dataomni-rs/DataOmni) - Native client for SQL, MongoDB, Redis, Neo4j, and Elasticsearch with keychain credentials, previewed transactions, and read-only MCP.
 - [DevPod](https://github.com/loft-sh/devpod) - Client-only tool to create reproducible dev environments on any backend.
 - [GitButler](https://github.com/gitbutlerapp/gitbutler) - Git client with virtual branches and a modern workflow.
 - [Hopp](https://github.com/gethopp/hopp) - Open-source remote pair programming app.
