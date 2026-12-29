@@ -109,6 +109,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 - [AudioGhost](https://github.com/0x0funky/audioghost-ai) - Pull any sound out of audio or video by typing what it is (SAM-Audio), then mix and export, offline on your own GPU.
 - [Cap](https://github.com/CapSoftware/Cap) - Open-source screen recorder and sharing tool. (Commercial)
+- [Jamlo](https://jamlo.app) - Local-first music practice studio with on-device 4/6-stem AI separation, guitar and bass AI TAB (beta), C++17 pitch-locked 0.25x-2.00x speed and key control, live 2-octave piano and Capo chord views, and 500 backing tracks for macOS and Windows. Closed-source. (Commercial)
 - [Lap](https://github.com/julyx10/lap) - Lap is a free, open-source, local-first photo manager for macOS, Windows, and Linux. 
 - [LocalSR](https://github.com/HerRei/local-upscale) - Offline AI upscaler for photos and videos that also removes noise, blur and JPEG artifacts and adds colour.
 - [Multistream](https://github.com/ilanzgx/multistream) - Watch multiple live streams simultaneously from Twitch, Kick, and YouTube with integrated chat, stream recording, and local AI transcription.
