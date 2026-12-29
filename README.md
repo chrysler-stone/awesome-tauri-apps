@@ -142,6 +142,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Pake](https://github.com/tw93/Pake) - Turn any web page into a lightweight desktop app with one command.
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - Multi-connection download manager for Windows, macOS and Linux with crash-safe resume, a browser extension, video and torrent downloads.
 - [Seelen UI](https://github.com/eythaann/Seelen-UI) - Fully customizable desktop environment for Windows 10/11 with dock, toolbar and launcher.
+- [SocketSweep](https://github.com/VishnuSrivatsava/SocketSweep) - Fast, open-source Android storage analyzer over USB/ADB with an interactive treemap, duplicate finder, safe cleanup, and two-way file transfers for Windows, macOS, and Linux.
 - [Swift Salamander](https://swiftsalamander.app) - Multi-pane file manager for macOS with cloud and network storage, batch rename, disk analyzer and integrated terminal. Closed-source. (Commercial)
 
 ## Contributing
