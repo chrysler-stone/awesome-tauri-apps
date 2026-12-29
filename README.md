@@ -39,6 +39,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ### AI Coding
 
+- [Alook](https://github.com/alookai/alook) - Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents (Claude Code, Codex, OpenCode), with a Tauri desktop app.
 - [Bloop](https://github.com/BloopAI/bloop) - AI-powered code search and Q&A over your codebase (archived).
 - [CC Switch](https://github.com/farion1231/cc-switch) - Desktop tool to manage and switch providers and configs for Claude Code, Codex and similar AI coding CLIs.
 - [CodexMonitor](https://github.com/Dimillian/CodexMonitor) - Desktop app to monitor and manage Codex sessions, for macOS and Linux.
