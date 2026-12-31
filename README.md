@@ -62,6 +62,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [MarkFlowy](https://github.com/drl990114/MarkFlowy) - Modern Markdown editor with a WYSIWYG mode.
 - [mdSilo](https://github.com/mdSilo/mdSilo-app) - Lightweight Markdown knowledge base with bidirectional links.
 - [NoteGen](https://github.com/codexu/note-gen) - Markdown notes with AI-assisted capture and sync.
+- [OmniVault](https://github.com/webtools-dotcom/OmniVault) - Local-first notes, links, screenshots and files that sync between Windows and Android over your own Wi-Fi, with no account or cloud.
 - [Project Graph](https://github.com/graphif/project-graph) - Node-based visual tool for organizing thoughts and notes in a non-linear way.
 
 ## Developer Tools
