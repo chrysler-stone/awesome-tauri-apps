@@ -133,6 +133,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Annimate](https://github.com/matthias-stemmler/annimate) - Convenient export of query results from the ANNIS system for linguistic corpora.
 - [dcmage](https://dcmage.com) - DICOM tag editor, anonymizer and 3D viewer for macOS and the browser that processes studies locally. Closed-source.
 - [GeoLibre](https://github.com/opengeos/GeoLibre) - Lightweight, cloud-native GIS platform to visualize, explore and analyze geospatial data.
+- [Plotsmith](https://github.com/will21133/plotsmith) - Scientific plotting from spreadsheets with error bars, curve fitting, statistical tests and vector PDF export.
 
 ## Utilities
 
