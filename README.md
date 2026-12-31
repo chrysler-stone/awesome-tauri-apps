@@ -82,6 +82,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Focus](https://ripplestudios.app) - Local-first Windows desktop application for automated personal time tracking. Closed-source.
 - [Kunkun](https://github.com/kunkunsh/kunkun) - Extensible cross-platform launcher with a plugin system.
 - [Kensaku](https://github.com/yjid/kensaku) - Local file search that reads inside documents, code, and screenshots (OCR). Alt+Space launcher, meaning-based search, MCP agent access. Free, MIT.
+- [Niwcast](https://github.com/RMoura98/niwcast) - Keyboard launcher for Windows with app search, a calculator, clipboard history, emoji and quicklinks.
 - [Readest](https://github.com/readest/readest) - Modern, feature-rich ebook reader focused on immersive reading. (Commercial)
 - [Skykeep](https://github.com/YashwanthKamireddi/Skykeep) - iCloud Notes, Reminders, Calendar, Contacts, Drive and Photos as desktop apps for Linux and Windows, kept in a local library that works offline. (Free & Open Source)
 - [Supply Chain Toolkit](https://github.com/SuperDaniel-cn/supply_chain_toolkit) - A zero-database, offline desktop inventory decision-making and forecasting tool for procurement and supply chain planners.
