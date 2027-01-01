@@ -113,6 +113,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [LocalSR](https://github.com/HerRei/local-upscale) - Offline AI upscaler for photos and videos that also removes noise, blur and JPEG artifacts and adds colour.
 - [Multistream](https://github.com/ilanzgx/multistream) - Watch multiple live streams simultaneously from Twitch, Kick, and YouTube with integrated chat, stream recording, and local AI transcription.
 - [Musicat](https://github.com/basharovV/musicat) - Sleek desktop music player and tagger for offline music.
+- [NadaEQ](https://github.com/yutthaphon/NadaEQ) - System-wide and per-app real-time 24-band parametric and FIR equalizer, ViPER psychoacoustic FX, binaural virtual 7.1 HRTF spatializer, and RNNoise AI mic denoiser for Windows.
 - [Spacedrive](https://github.com/spacedriveapp/spacedrive) - Cross-device virtual file explorer.
 - [Zenith](https://github.com/tonieninja/zenith-player) - Unofficial YouTube Music desktop player with synced lyrics, a 15-band EQ, crossfade, offline downloads and a phone remote.
 
