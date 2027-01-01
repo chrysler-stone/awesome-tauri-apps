@@ -39,6 +39,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ### AI Coding
 
+- [Adeorq](https://github.com/Mun1to/Adeorq-releases) - Desktop panel that runs several AI coding agents side by side in real terminals and tells you which one is waiting for you.
 - [Bloop](https://github.com/BloopAI/bloop) - AI-powered code search and Q&A over your codebase (archived).
 - [CC Switch](https://github.com/farion1231/cc-switch) - Desktop tool to manage and switch providers and configs for Claude Code, Codex and similar AI coding CLIs.
 - [CodexMonitor](https://github.com/Dimillian/CodexMonitor) - Desktop app to monitor and manage Codex sessions, for macOS and Linux.
