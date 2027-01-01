@@ -66,6 +66,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 ## Developer Tools
 
+- [Bakrac](https://github.com/okan/bakrac) - Open-source desktop console for Elasticsearch on macOS with Query DSL autocomplete, inline mapping diagnostics, and Keychain-backed connections.
 - [DevPod](https://github.com/loft-sh/devpod) - Client-only tool to create reproducible dev environments on any backend.
 - [GitButler](https://github.com/gitbutlerapp/gitbutler) - Git client with virtual branches and a modern workflow.
 - [Hopp](https://github.com/gethopp/hopp) - Open-source remote pair programming app.
