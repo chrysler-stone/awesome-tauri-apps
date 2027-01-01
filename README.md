@@ -29,6 +29,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 - [Jan](https://github.com/menloresearch/jan) - Open-source, offline-first ChatGPT alternative running local LLMs.
 - [Local.ai](https://github.com/louisgv/local.ai) - Simple app to run AI models locally with no GPU required.
 - [NextChat](https://github.com/ChatGPTNextWeb/NextChat) - Lightweight, fast AI assistant with a desktop app supporting many model providers.
+- [UnoOne Power](https://github.com/inbharatai/UnoOne-Power) - Local AI workspace for Windows that runs compatible GGUF models and keeps encrypted memory across model changes; source-available.
 
 ### Speech & Transcription
 
