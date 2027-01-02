@@ -68,6 +68,7 @@ Tauri lets you build small, fast and secure apps with a web frontend and a Rust 
 
 - [DevPod](https://github.com/loft-sh/devpod) - Client-only tool to create reproducible dev environments on any backend.
 - [GitButler](https://github.com/gitbutlerapp/gitbutler) - Git client with virtual branches and a modern workflow.
+- [Gitilla](https://github.com/gitilla/gitilla) - Free, open-source (Apache-2.0) cross-platform desktop Git client with a virtualized commit graph, line-level staging, interactive bisect, merge conflict resolution, and GitHub/GitLab/Forgejo/Gitea integration.
 - [Hopp](https://github.com/gethopp/hopp) - Open-source remote pair programming app.
 - [Hoppscotch](https://github.com/hoppscotch/hoppscotch) - Open-source API development ecosystem (desktop app built with Tauri). (Commercial)
 - [kftray](https://github.com/hcavarsan/kftray) - Manage Kubernetes port-forwards from the system tray.
